@@ -1,0 +1,5 @@
+# Формат:
+# Название страницы - URL
+# или просто URL
+
+SberGeo Functional Subsystem - https://meta.sberbank.ru/meta/earp/functionalSubsystem/236500

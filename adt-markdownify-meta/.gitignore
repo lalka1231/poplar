@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+meta_exporter.yaml
+
+output/
+temp_html/
+
+.env
+*.log

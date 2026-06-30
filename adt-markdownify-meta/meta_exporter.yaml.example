@@ -1,0 +1,38 @@
+mode: "cdp_existing"
+
+meta_urls_file: "meta_urls.txt"
+output_dir: "output"
+temp_html_dir: "temp_html"
+
+cdp:
+  endpoint_url: "http://127.0.0.1:9222"
+  target_url_contains: "sberbank.ru"
+  fallback_title: "META page"
+  wait_timeout_seconds: 60
+  poll_interval_seconds: 2
+
+browser:
+  type: "sberbrowser"
+  path_to_exe: "/opt/Sberbrowser/sberbrowser/sberbrowser"
+
+browser_settings:
+  headless: false
+  slow_mo: 1000
+  viewport_width: 1920
+  viewport_height: 1080
+  wait_until: "domcontentloaded"
+  page_load_timeout: 60000
+  args:
+    - "--no-sandbox"
+    - "--disable-setuid-sandbox"
+    - "--disable-dev-shm-usage"
+    - "--disable-component-update"
+    - "--disable-background-networking"
+    - "--disable-sync"
+    - "--password-store=basic"
+    - "--use-mock-keychain"
+
+scraping:
+  max_retries: 3
+  retry_delay: 2
+  request_delay: 1
